@@ -44,5 +44,7 @@ This repository showcases my work for the **Business Analytics Internship** at *
 * **Top Asset:** **PPF** and **Mutual Funds** are the most preferred avenues.
 * **Goal-Oriented:** **Retirement Planning** is the #1 savings objective for the 27-29 age group.
 * **Expectations:** The majority of investors look for returns in the **10%-20%** range.
+* 📫 Connect with Me:
+- **LinkedIn:** [https://www.linkedin.com/in/ashish-rajak27]
 
 ---
